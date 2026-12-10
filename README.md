@@ -1,5 +1,9 @@
 # 🌦️ Weather-App Native
 
+> **The story.** The phone version of my [Weather-App](https://github.com/KeenThought/Weather-App), built in November 2024 with React Native, Expo and TypeScript. My first cross-platform app, and the first project where I worked in branches and merged through pull requests.
+>
+> *Learning project, finished. Kept here as part of my journey.*
+
 Welcome to **Weather-App Native** – a cross-platform React Native application designed to provide real-time weather updates, forecasts, and more. With a modern UI, dark/light themes, and weather-specific elements, it’s crafted for users who value both functionality and aesthetics. The app includes additional pages like **About**, **Contact**, **Privacy Policy**, and **Terms of Service**.
 
 ---
